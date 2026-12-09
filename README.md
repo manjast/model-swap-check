@@ -2,6 +2,8 @@
 
 OpenAI removes `gpt-4o-mini` from its API on 2027-01-14. This repository decides, with frozen rules and replayable evidence, what should replace it in a support-message router: a model reads a customer message, picks one of 50 team queues and states its confidence; above a threshold the message is routed automatically, below it a person decides.
 
+The [model-swap article](https://stefanmanja.com/writing/model-swap-check/) explains what went wrong when only the model ID changed and how to compare replacements at a fixed misroute limit.
+
 Four ways out were tested on 9,758 Banking77 test messages:
 
 - OpenAI's named successor, `gpt-6-luna` (Luna), with the incumbent prompt and with an adapted prompt;
